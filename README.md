@@ -1,16 +1,33 @@
-# profile_app
+# 👤 Profile App – A Simple Profile UI in Flutter  
 
-A new Flutter project.
+Profile App is a beginner-friendly Flutter application that displays a user’s profile with clean design and interactive features. It’s perfect for practicing UI layout, state management, and widget structuring in Flutter.  
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 🚀 Features  
+- 📷 Display a profile picture with name and location  
+- 📊 Show completed projects, rating, and hourly rate in styled containers  
+- 👍 Like button with live counter  
+- ➕ Follow button with live counter  
+- 📝 "About" section with bio and expertise details  
+- 🎨 Clean and responsive UI using Flutter layout widgets  
 
-A few resources to get you started if this is your first Flutter project:
+---
+## 📱 Screenshot
+<img width="1919" height="1017" alt="Screenshot 2025-08-09 051243" src="https://github.com/user-attachments/assets/4f6178b0-f1eb-480c-b9e5-2128d2e36fe7" />
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 📌 What I Did  
+✅ Designed the profile layout using **Column** and **Row** widgets  
+✅ Used **CircleAvatar** for profile image  
+✅ Added interactive like and follow counters using **StatefulWidget** and `setState()`  
+✅ Styled the stat boxes with **Container** and rounded corners  
+✅ Implemented proper text alignment and spacing with `crossAxisAlignment` and `SizedBox`  
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## 🌱 What I Learned  
+- How to combine **StatelessWidget** and **StatefulWidget** in the same screen  
+- Basics of **state management** using `setState()`  
+- Structuring Flutter UI with **Rows**, **Columns**, and **Containers**  
+- Using **padding**, **margins**, and **borders** for better design  
+- Applying custom colors and text styles for a professional look  
